@@ -1,1 +1,3 @@
-
+Software used: Intel Quartus Prime
+.qpf and .v files will be shared for reconstructing simulations
+Mostly used the RTL viewer and RTL simulation
